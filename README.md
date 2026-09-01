@@ -1,5 +1,3 @@
-![Profile views](https://komarev.com/ghpvc/?username=Mengheak&color=blue)
-
 # Hi, I'm Chheang Mengheak 👋
 
 Final-year Computer Science student at the **Royal University of Phnom Penh**  
