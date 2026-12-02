@@ -1,35 +1,32 @@
 # Hi, I'm Chheang Mengheak 👋
 
-Final-year Computer Science student at the **Royal University of Phnom Penh**  
-Frontend developer with 1 year of professional experience — building toward backend engineering with Spring Boot.
+I’m a final-year Computer Science student at the **Royal University of Phnom Penh** with one year of professional frontend experience. I build backend services with Java and Spring Boot, and I use Python to build applications with large language models (LLMs).
+
+**I’m open to intern/junior roles in Java backend development or AI engineering.**
 
 ## About me
 
-I started out writing interfaces in React and Next.js, and along the way I became
-more interested in what happens behind them: how data is modeled, how services are
-structured, and how systems stay reliable under load. That curiosity pulled me
-toward the JVM, and I've been building Spring Boot projects ever since.
+I started out building interfaces with React and Next.js. Working with APIs made me curious about the decisions behind them. How should a service model its data? What should happen when a request fails? I started building Spring Boot projects to explore those questions.
 
-I'm looking for a backend role where I can grow as a Spring Boot developer —
-open to any industry, as long as the problems are real and the team ships.
+That curiosity now shapes my AI projects too. I’m building a research assistant that searches documents and uses the relevant passages to answer questions. I enjoy figuring out why a search missed the right passage and how to improve the next answer.
 
-## Tech Stack
+## Tech stack
 
-**Backend** — Java · Spring Boot · Spring Security · Spring Data JPA · REST APIs  
-**Frontend** — React · Next.js · TypeScript · Tailwind CSS  
-**Database** — PostgreSQL · MySQL  
-**Tools** — Git · Docker · Postman · Maven
+- **Backend** — Java · Spring Boot · Spring Security · Spring Data JPA · REST APIs 
+- **AI development** — Python · AI · LangChain · LangGraph · LLMs · Chroma
+- **Frontend** — React · Next.js · TypeScript · Tailwind CSS
+- **Databases** — PostgreSQL · MySQL
+- **Tools** — Git · Docker · Postman · Maven
 
-## What I'm working on
+## What I’m working on
 
-- 🌱 Deepening my Spring Boot knowledge — authentication, layered architecture, testing
-- 🔨 Building backend projects that go past CRUD: real auth, real validation, real error handling
-- 🎯 Preparing for a backend developer role after graduation
+- **Java backend development** — Building and testing Spring Boot APIs with authentication, request validation, and consistent error responses.
+- **Retrieval-augmented generation (RAG)** — Comparing search strategies in my research assistant to see which ones find the passages needed to answer a question.
+- **AI agents** — Learning how to use LangGraph to let an LLM choose a tool and use its result.
 
-## Featured Projects
+## Featured projects
 
-Take a look at my pinned repositories below — each one has a README with
-setup instructions and a walkthrough of the architecture.
+Explore my pinned repositories below for setup instructions and a walkthrough of each project’s architecture.
 
 ## Get in touch
 
